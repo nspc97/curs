@@ -1,6 +1,6 @@
 {
     "date": "04.12.2026",
-    "timestamp": 1796375344343,
+    "timestamp": 1796407026303,
     "sources": {
         "bnm": {
             "name": "Banca Națională (BNM)",
@@ -106,11 +106,11 @@
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.07,
+                    "buy": 20.08,
                     "sell": 20.22
                 },
                 "usd": {
-                    "buy": 18.5,
+                    "buy": 18.53,
                     "sell": 18.7
                 },
                 "gbp": {
@@ -158,7 +158,7 @@
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.0,
+                    "buy": 20.08,
                     "sell": 20.28
                 },
                 "usd": {
@@ -166,7 +166,7 @@
                     "sell": 18.78
                 },
                 "gbp": {
-                    "buy": 23.92,
+                    "buy": 23.96,
                     "sell": 24.4
                 },
                 "ron": {
@@ -174,7 +174,7 @@
                     "sell": 3.83
                 },
                 "chf": {
-                    "buy": 21.64,
+                    "buy": 21.67,
                     "sell": 22.25
                 }
             }
@@ -202,11 +202,11 @@
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.07,
+                    "buy": 20.09,
                     "sell": 20.23
                 },
                 "usd": {
-                    "buy": 18.52,
+                    "buy": 18.54,
                     "sell": 18.73
                 },
                 "gbp": {
