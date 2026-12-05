@@ -1,6 +1,6 @@
 {
-    "date": "04.12.2026",
-    "timestamp": 1796407026303,
+    "date": "05.12.2026",
+    "timestamp": 1796493480350,
     "sources": {
         "bnm": {
             "name": "Banca Națională (BNM)",
@@ -79,43 +79,21 @@
                 }
             }
         },
-        "exim": {
-            "name": "Eximbank",
-            "type": "commercial",
-            "rates": {
-                "eur": {
-                    "buy": 20.03,
-                    "sell": 20.23
-                },
-                "usd": {
-                    "buy": 18.48,
-                    "sell": 18.72
-                },
-                "gbp": {
-                    "buy": 23.85,
-                    "sell": 24.25
-                },
-                "ron": {
-                    "buy": 3.72,
-                    "sell": 3.82
-                }
-            }
-        },
         "fincom": {
             "name": "FinComBank",
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.08,
-                    "sell": 20.22
+                    "buy": 20.1,
+                    "sell": 20.25
                 },
                 "usd": {
-                    "buy": 18.53,
-                    "sell": 18.7
+                    "buy": 18.54,
+                    "sell": 18.72
                 },
                 "gbp": {
                     "buy": 23.9,
-                    "sell": 24.3
+                    "sell": 24.35
                 },
                 "ron": {
                     "buy": 3.7,
@@ -158,23 +136,23 @@
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.08,
-                    "sell": 20.28
+                    "buy": 20.05,
+                    "sell": 20.29
                 },
                 "usd": {
-                    "buy": 18.43,
-                    "sell": 18.78
+                    "buy": 18.47,
+                    "sell": 18.74
                 },
                 "gbp": {
-                    "buy": 23.96,
-                    "sell": 24.4
+                    "buy": 23.95,
+                    "sell": 24.45
                 },
                 "ron": {
-                    "buy": 3.71,
-                    "sell": 3.83
+                    "buy": 3.7,
+                    "sell": 3.82
                 },
                 "chf": {
-                    "buy": 21.67,
+                    "buy": 21.65,
                     "sell": 22.25
                 }
             }
@@ -184,12 +162,12 @@
             "type": "commercial",
             "rates": {
                 "eur": {
-                    "buy": 20.07,
-                    "sell": 20.13
+                    "buy": 20.08,
+                    "sell": 20.15
                 },
                 "usd": {
-                    "buy": 18.5,
-                    "sell": 18.6
+                    "buy": 18.45,
+                    "sell": 18.65
                 },
                 "ron": {
                     "buy": 3.71,
