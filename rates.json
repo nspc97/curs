@@ -1,6 +1,6 @@
 {
-    "date": "05.12.2026",
-    "timestamp": 1796493480350,
+    "date": "06.12.2026",
+    "timestamp": 1796579521558,
     "sources": {
         "bnm": {
             "name": "Banca Națională (BNM)",
@@ -76,28 +76,6 @@
                 "rub": {
                     "buy": 0.0,
                     "sell": 0.0
-                }
-            }
-        },
-        "fincom": {
-            "name": "FinComBank",
-            "type": "commercial",
-            "rates": {
-                "eur": {
-                    "buy": 20.1,
-                    "sell": 20.25
-                },
-                "usd": {
-                    "buy": 18.54,
-                    "sell": 18.72
-                },
-                "gbp": {
-                    "buy": 23.9,
-                    "sell": 24.35
-                },
-                "ron": {
-                    "buy": 3.7,
-                    "sell": 3.82
                 }
             }
         },
