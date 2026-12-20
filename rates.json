@@ -1,6 +1,6 @@
 {
-    "date": "19.12.2026",
-    "timestamp": 1797711315960,
+    "date": "20.12.2026",
+    "timestamp": 1797779682435,
     "sources": {
         "bnm": {
             "name": "Banca Națională (BNM)",
@@ -47,36 +47,6 @@
                 "try": 0.3645,
                 "uzs": 0.001542,
                 "xdr": 24.8926
-            }
-        },
-        "otp": {
-            "name": "OTP Bank",
-            "type": "commercial",
-            "rates": {
-                "eur": {
-                    "buy": 19.98,
-                    "sell": 20.25
-                },
-                "usd": {
-                    "buy": 18.54,
-                    "sell": 18.9
-                },
-                "gbp": {
-                    "buy": 23.75,
-                    "sell": 24.4
-                },
-                "ron": {
-                    "buy": 3.7,
-                    "sell": 3.79
-                },
-                "uah": {
-                    "buy": 0.34,
-                    "sell": 0.4
-                },
-                "rub": {
-                    "buy": 0.0,
-                    "sell": 0.0
-                }
             }
         },
         "maib": {
@@ -176,6 +146,32 @@
                 "chf": {
                     "buy": 21.0,
                     "sell": 21.7
+                }
+            }
+        },
+        "ecb": {
+            "name": "EuroCreditBank",
+            "type": "commercial",
+            "rates": {
+                "eur": {
+                    "buy": 19.97,
+                    "sell": 20.15
+                },
+                "usd": {
+                    "buy": 18.57,
+                    "sell": 18.82
+                },
+                "gbp": {
+                    "buy": 23.5,
+                    "sell": 24.0
+                },
+                "ron": {
+                    "buy": 3.68,
+                    "sell": 3.77
+                },
+                "chf": {
+                    "buy": 21.25,
+                    "sell": 21.65
                 }
             }
         }
