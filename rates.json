@@ -1,6 +1,6 @@
 {
     "date": "24.12.2026",
-    "timestamp": 1798129775283,
+    "timestamp": 1798149556479,
     "sources": {
         "bnm": {
             "name": "Banca Națională (BNM)",
@@ -176,32 +176,6 @@
                 "chf": {
                     "buy": 21.0,
                     "sell": 21.7
-                }
-            }
-        },
-        "ecb": {
-            "name": "EuroCreditBank",
-            "type": "commercial",
-            "rates": {
-                "eur": {
-                    "buy": 19.93,
-                    "sell": 20.13
-                },
-                "usd": {
-                    "buy": 18.62,
-                    "sell": 18.85
-                },
-                "gbp": {
-                    "buy": 23.66,
-                    "sell": 24.06
-                },
-                "ron": {
-                    "buy": 3.69,
-                    "sell": 3.77
-                },
-                "chf": {
-                    "buy": 21.35,
-                    "sell": 21.75
                 }
             }
         }
